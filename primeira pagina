@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <h1>Caio Rodrigo Nunes</h1>
+
+    <img src="https://share.google/eTXQ421EmcZTKW2ms" alt="">
+
+    <a href="http://youtube.com" target="_blank" rel="noopener noreferrer"></a>
+
+    <ul>
+        <li>Jogar FUtevolei</li>
+        <li>Sair com minha namorada</li>
+        <li>Escutar pagode</li>
+    </ul>
+
+</body>
+</html>
